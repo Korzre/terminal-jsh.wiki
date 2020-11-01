@@ -5,7 +5,7 @@
 ## Implementar o método lerComando()
 <img src="https://i.pinimg.com/originals/a6/7a/2a/a67a2aaa917fd06458ce74485ebb98ff.gif" width=450 height=300>
 
-## Implemementar o método executarComando() dando sequencia aos pequenos métodos dentro dele
+## Implemementar o método executarComando() dando sequencia as instruções dentro dele
 * **encerrar**: termina o programa retornando 0 (significa que terminou com sucesso, sem
 erros);
 *  **relogio**: exibe a data e a hora atual do sistema. Implementar esta ação no método
