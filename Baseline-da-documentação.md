@@ -34,5 +34,5 @@ Baseando-se nos requisitos aqui está a baseline da documentação, aqui serão 
 
 --------------------------------------------
 
-<a href="https://github.com/Korzre/terminal-jsh.wiki.git">Requisitos</a>
+<a href="https://github.com/Korzre/terminal-jsh/wiki/Requisitos">Requisitos</a>
 ---
